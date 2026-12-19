@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local build / runtime artifacts
+build/
+release/
+.screenshots/
+*.log
+
+# Frontend
+desktop/node_modules/
+desktop/dist/
+desktop/.tmp/
+
+# Tauri / Rust
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+desktop/src-tauri/binaries/*.exe
+
+# Secrets / local config
+.env
+.env.*
+config.json

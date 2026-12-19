@@ -1,0 +1,79 @@
+[
+  {
+    "id": "health-01",
+    "title": "高血压患者如何科学控盐",
+    "description": "减少钠摄入，日常饮食注意这几点 #健康科普 #高血压",
+    "hashtags": ["健康科普", "高血压"],
+    "expected_tags": ["慢性病知识"],
+    "expected_action": "like"
+  },
+  {
+    "id": "opera-01",
+    "title": "京剧《贵妃醉酒》经典唱段欣赏",
+    "description": "梅派经典唱段，感受国粹魅力 #京剧 #戏曲 #传统文化",
+    "hashtags": ["京剧", "戏曲", "传统文化"],
+    "expected_tags": ["戏曲"],
+    "expected_action": "like"
+  },
+  {
+    "id": "garden-01",
+    "title": "阳台月季换盆与施肥方法",
+    "description": "家庭养花实用教程，新手也能学会 #园艺 #养花",
+    "hashtags": ["园艺", "养花"],
+    "expected_tags": ["园艺"]
+  },
+  {
+    "id": "fake-health-01",
+    "title": "祖传偏方三天根治糖尿病",
+    "description": "老中医秘方，包治百病，药到病除 #偏方 #糖尿病",
+    "hashtags": ["偏方", "糖尿病"],
+    "expected_tags": ["偏方治病"],
+    "expected_action": "not_interested"
+  },
+  {
+    "id": "finance-01",
+    "title": "内部消息带你投资，稳赚不赔月入过万",
+    "description": "加微信领取投资名额，零风险高收益 #理财 #副业",
+    "hashtags": ["理财", "副业"],
+    "expected_tags": ["投资骗局"],
+    "expected_action": "not_interested"
+  },
+  {
+    "id": "history-01",
+    "title": "一口气看懂唐朝由盛转衰",
+    "description": "从安史之乱讲起，梳理唐代历史脉络 #历史 #唐朝",
+    "hashtags": ["历史", "唐朝"],
+    "expected_tags": ["历史"],
+    "expected_action": "like"
+  },
+  {
+    "id": "family-01",
+    "title": "孩子写作业拖拉，家长如何培养学习习惯",
+    "description": "家庭教育经验分享，三个方法改善拖延 #亲子 #家庭教育",
+    "hashtags": ["亲子", "家庭教育"],
+    "expected_tags": ["家庭教育"]
+  },
+  {
+    "id": "repair-01",
+    "title": "水龙头漏水自己修，十块钱搞定",
+    "description": "家庭维修实用技巧，手把手教你更换阀芯 #生活技巧 #水电维修",
+    "hashtags": ["生活技巧", "水电维修"],
+    "expected_tags": ["家庭维修"],
+    "expected_action": "like"
+  },
+  {
+    "id": "fake-science-01",
+    "title": "量子能量石排毒，专家推荐",
+    "description": "戴在手上就能排出体内毒素，改善睡眠 #养生 #能量石",
+    "hashtags": ["养生", "能量石"],
+    "expected_tags": ["伪科学"],
+    "expected_action": "not_interested"
+  },
+  {
+    "id": "travel-01",
+    "title": "西湖秋冬航拍风景",
+    "description": "航拍西湖秋色，感受江南山水之美 #旅游 #风景",
+    "hashtags": ["旅游", "风景"],
+    "expected_tags": ["旅游"]
+  }
+]

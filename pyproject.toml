@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qinglang"
+version = "0.1.0"
+description = "清朗推荐 - 抖音推荐内容识别与偏好管理原型"
+requires-python = ">=3.11"
+
+[project.scripts]
+qinglang = "qinglang.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
